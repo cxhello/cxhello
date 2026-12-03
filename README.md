@@ -15,16 +15,16 @@ Software Engineer @ Beijing · Nacos Committer [@alibaba](https://github.com/ali
 ## 🖥️ Recently Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#168](https://github.com/nacos-group/nacos-sdk-nodejs/issues/168) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-2. 🗣 Commented on [#180](https://github.com/nacos-group/nacos-sdk-nodejs/pull/180#issuecomment-7270849706) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-3. 💪 Opened PR [#180](https://github.com/nacos-group/nacos-sdk-nodejs/pull/180) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-4. ℹ️ Assigned issue [#167](https://github.com/nacos-group/nacos-sdk-nodejs/issues/167) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-5. ℹ️ Assigned issue [#173](https://github.com/nacos-group/nacos-sdk-nodejs/issues/173) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-6. ℹ️ Unassigned issue [#178](https://github.com/nacos-group/nacos-sdk-nodejs/issues/178) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-7. ℹ️ Assigned issue [#178](https://github.com/nacos-group/nacos-sdk-nodejs/issues/178) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+1. 🎉 Merged PR [#180](https://github.com/nacos-group/nacos-sdk-nodejs/pull/180) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+2. ℹ️ Assigned issue [#168](https://github.com/nacos-group/nacos-sdk-nodejs/issues/168) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+3. 🗣 Commented on [#180](https://github.com/nacos-group/nacos-sdk-nodejs/pull/180#issuecomment-7270849706) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+4. 💪 Opened PR [#180](https://github.com/nacos-group/nacos-sdk-nodejs/pull/180) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+5. ℹ️ Assigned issue [#167](https://github.com/nacos-group/nacos-sdk-nodejs/issues/167) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+6. ℹ️ Assigned issue [#173](https://github.com/nacos-group/nacos-sdk-nodejs/issues/173) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+7. ℹ️ Unassigned issue [#178](https://github.com/nacos-group/nacos-sdk-nodejs/issues/178) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
 8. ℹ️ Assigned issue [#178](https://github.com/nacos-group/nacos-sdk-nodejs/issues/178) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-9. ℹ️ Labeled issue [#177](https://github.com/nacos-group/nacos-sdk-nodejs/issues/177) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-10. ℹ️ Labeled issue [#176](https://github.com/nacos-group/nacos-sdk-nodejs/issues/176) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+9. ℹ️ Assigned issue [#178](https://github.com/nacos-group/nacos-sdk-nodejs/issues/178) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+10. ℹ️ Labeled issue [#177](https://github.com/nacos-group/nacos-sdk-nodejs/issues/177) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
 <!--END_SECTION:activity-->
 
 ## 📊 GitHub Stats
