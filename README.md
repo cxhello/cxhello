@@ -15,16 +15,16 @@ Software Engineer @ Beijing · Nacos Committer [@alibaba](https://github.com/ali
 ## 🖥️ Recently Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943#issuecomment-7544273037) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-2. 💪 Opened PR [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-3. ❗ Opened issue [#942](https://github.com/nacos-group/nacos-sdk-go/issues/942) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-4. 🗣 Commented on [#913](https://github.com/nacos-group/nacos-sdk-go/issues/913#issuecomment-7543993300) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-5. 🔒 Closed issue [#913](https://github.com/nacos-group/nacos-sdk-go/issues/913) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-6. 🎉 Merged PR [#184](https://github.com/nacos-group/nacos-sdk-nodejs/pull/184) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-7. 🎉 Merged PR [#941](https://github.com/nacos-group/nacos-sdk-go/pull/941) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-8. 🎉 Merged PR [#924](https://github.com/nacos-group/nacos-sdk-go/pull/924) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-9. 💪 Opened PR [#143](https://github.com/fastclaw-ai/fastclaw/pull/143) in [fastclaw-ai/fastclaw](https://github.com/fastclaw-ai/fastclaw)
-10. 🗣 Commented on [#924](https://github.com/nacos-group/nacos-sdk-go/pull/924#issuecomment-7504508066) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+1. 🎉 Merged PR [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+2. 🗣 Commented on [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943#issuecomment-7610652978) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+3. 🗣 Commented on [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943#issuecomment-7544273037) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+4. 💪 Opened PR [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+5. ❗ Opened issue [#942](https://github.com/nacos-group/nacos-sdk-go/issues/942) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+6. 🗣 Commented on [#913](https://github.com/nacos-group/nacos-sdk-go/issues/913#issuecomment-7543993300) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+7. 🔒 Closed issue [#913](https://github.com/nacos-group/nacos-sdk-go/issues/913) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+8. 🎉 Merged PR [#184](https://github.com/nacos-group/nacos-sdk-nodejs/pull/184) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+9. 🎉 Merged PR [#941](https://github.com/nacos-group/nacos-sdk-go/pull/941) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+10. 🎉 Merged PR [#924](https://github.com/nacos-group/nacos-sdk-go/pull/924) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
 <!--END_SECTION:activity-->
 
 ## 📊 GitHub Stats
