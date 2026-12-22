@@ -15,16 +15,16 @@ Software Engineer @ Beijing · Nacos Committer [@alibaba](https://github.com/ali
 ## 🖥️ Recently Activity
 
 <!--START_SECTION:activity-->
-1. 🔓 Reopened issue [#879](https://github.com/nacos-group/nacos-sdk-go/issues/879) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-2. ❗ Opened issue [#14424](https://github.com/apache/apisix/issues/14424) in [apache/apisix](https://github.com/apache/apisix)
-3. 🗣 Commented on [#162](https://github.com/nacos-group/nacos-sdk-nodejs/issues/162#issuecomment-7760582531) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
-4. 🎉 Merged PR [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-5. 🗣 Commented on [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943#issuecomment-7610652978) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-6. 🗣 Commented on [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943#issuecomment-7544273037) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-7. 💪 Opened PR [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-8. ❗ Opened issue [#942](https://github.com/nacos-group/nacos-sdk-go/issues/942) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-9. 🗣 Commented on [#913](https://github.com/nacos-group/nacos-sdk-go/issues/913#issuecomment-7543993300) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
-10. 🔒 Closed issue [#913](https://github.com/nacos-group/nacos-sdk-go/issues/913) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+1. 🗣 Commented on [#14424](https://github.com/apache/apisix/issues/14424#issuecomment-7933900785) in [apache/apisix](https://github.com/apache/apisix)
+2. 🔓 Reopened issue [#879](https://github.com/nacos-group/nacos-sdk-go/issues/879) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+3. ❗ Opened issue [#14424](https://github.com/apache/apisix/issues/14424) in [apache/apisix](https://github.com/apache/apisix)
+4. 🗣 Commented on [#162](https://github.com/nacos-group/nacos-sdk-nodejs/issues/162#issuecomment-7760582531) in [nacos-group/nacos-sdk-nodejs](https://github.com/nacos-group/nacos-sdk-nodejs)
+5. 🎉 Merged PR [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+6. 🗣 Commented on [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943#issuecomment-7610652978) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+7. 🗣 Commented on [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943#issuecomment-7544273037) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+8. 💪 Opened PR [#943](https://github.com/nacos-group/nacos-sdk-go/pull/943) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+9. ❗ Opened issue [#942](https://github.com/nacos-group/nacos-sdk-go/issues/942) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
+10. 🗣 Commented on [#913](https://github.com/nacos-group/nacos-sdk-go/issues/913#issuecomment-7543993300) in [nacos-group/nacos-sdk-go](https://github.com/nacos-group/nacos-sdk-go)
 <!--END_SECTION:activity-->
 
 ## 📊 GitHub Stats
